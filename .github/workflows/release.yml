@@ -276,7 +276,7 @@ jobs:
           mv *.rpm bin/yandex-disk-photo-exporter_${{ steps.version.outputs.VERSION }}_linux_${{ matrix.arch }}.rpm
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: binaries-linux-${{ matrix.arch }}
           path: bin/*
@@ -316,7 +316,7 @@ jobs:
             .
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: binaries-windows-${{ matrix.arch }}
           path: bin/*
@@ -368,7 +368,7 @@ jobs:
           rm yandex-disk-photo-exporter
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: binaries-macos
           path: bin/*
